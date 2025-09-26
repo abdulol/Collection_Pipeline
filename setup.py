@@ -21,12 +21,11 @@ def get_requirements(file_path:str)->List[str]:
 
 
 
-
 setup(
     name="collection_prediction",
-    version="0.0.1",
-    author="kiran",
-    autor_email="kirankumar@leobrix.com",
+    version="0.0.2",
+    author="Abdul",
+    autor_email="Abdul@leobrix.com",
     packages=find_packages(),
     install_requires=get_requirements('requirements.txt')
 )

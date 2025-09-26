@@ -135,6 +135,8 @@ celerybeat.pid
 *.sage.py
 
 # Environments
+.raw_data
+.raw_split_data
 .env
 .envrc
 .venv

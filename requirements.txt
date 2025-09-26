@@ -2,4 +2,10 @@ pandas
 numpy
 seaborn
 scikit-learn
+matplotlib
+catboost
+tqdm
+s3fs
+xgboost
+psycopg2
 -e .
